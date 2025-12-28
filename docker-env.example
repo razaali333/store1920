@@ -1,0 +1,3 @@
+# Docker Environment Variables
+DB_PASSWORD=mysecretpassword
+DB_NAME=store1920_db
